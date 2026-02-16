@@ -1,4 +1,8 @@
-## Hi there 👋
+# Halo semua! 
+
+Perkenalkan nama saya **Prianda Dalvin Dwiraka**.<br>
+
+Saya seorang Mahasiswa Program Studi Matematika di Universitas Diponegoro.<br>
 
 <!--
 **priandadalvin/priandadalvin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
